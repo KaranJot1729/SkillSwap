@@ -154,7 +154,7 @@ export const MySessionsView: React.FC<MySessionsViewProps> = ({
             onClick={onGoToMarketplace}
             className="mt-4 rounded-full bg-[#f5c738] px-6 py-2.5 text-xs font-bold text-[#212121] hover:brightness-95"
           >
-            Explore Skills →
+            Open Marketplace →
           </button>
         </div>
       ) : (

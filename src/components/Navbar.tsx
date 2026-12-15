@@ -77,13 +77,13 @@ export const Navbar: React.FC<NavbarProps> = ({
   const navLinks: Array<{ id: ActiveTab; label: string; badge?: string | number }> = [
     { id: 'home', label: 'Home' },
     { id: 'how-it-works', label: 'How It Works' },
-    { id: 'marketplace', label: 'Explore Skills' },
+    { id: 'marketplace', label: 'Marketplace' },
     {
       id: 'sessions',
       label: 'My Sessions',
       badge: activeBookingsCount > 0 ? `${activeBookingsCount}/3` : undefined,
     },
-    { id: 'wallet', label: 'Credit Wallet' },
+    { id: 'wallet', label: 'Wallet' },
     {
       id: 'mentor',
       label: 'Mentor Desk',
@@ -99,17 +99,17 @@ export const Navbar: React.FC<NavbarProps> = ({
     badge?: string | number;
   }> = [
     { id: 'home', label: 'Home', icon: <Home className="h-4 w-4" /> },
-    { id: 'marketplace', label: 'Explore', icon: <Compass className="h-4 w-4" /> },
+    { id: 'marketplace', label: 'Marketplace', icon: <Compass className="h-4 w-4" /> },
     {
       id: 'sessions',
-      label: 'Sessions',
+      label: 'My Sessions',
       icon: <CalendarCheck2 className="h-4 w-4" />,
       badge: activeBookingsCount > 0 ? `${activeBookingsCount}/3` : undefined,
     },
     { id: 'wallet', label: 'Wallet', icon: <Coins className="h-4 w-4" /> },
     {
       id: 'mentor',
-      label: 'Mentor',
+      label: 'Mentor Desk',
       icon: <Briefcase className="h-4 w-4" />,
       badge: mentorPendingCount > 0 ? mentorPendingCount : undefined,
     },

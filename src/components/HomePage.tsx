@@ -132,7 +132,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               onClick={() => onNavigate('marketplace')}
               className="inline-flex items-center gap-2 rounded-full bg-[#f5c738] px-8 py-3.5 text-sm font-bold text-[#212121] card-shadow transition duration-200 hover:-translate-y-0.5 hover:brightness-95 active:scale-95"
             >
-              <span>Explore Skills</span>
+              <span>Skill Marketplace</span>
               <ArrowRight className="h-4 w-4" />
             </button>
 
@@ -301,7 +301,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                   <p className="font-mono-num mt-1 text-xl font-extrabold text-[#212121] dark:text-white">
                     {balance}
                   </p>
-                  <p className="mt-1 text-[10px] font-bold text-[#3478bb]">My wallet →</p>
+                  <p className="mt-1 text-[10px] font-bold text-[#3478bb]">Credit Wallet →</p>
                 </div>
                 <div className="rounded-xl bg-[#fdebdc] p-3 dark:bg-amber-950/30">
                   <p className="text-[10px] font-semibold text-[#595959] dark:text-stone-300">Active bookings</p>
@@ -322,7 +322,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                   <p className="font-mono-num mt-1 text-xl font-extrabold text-[#212121] dark:text-white">
                     {offers.length}
                   </p>
-                  <p className="mt-1 text-[10px] font-bold text-[#1f4e79]">Explore →</p>
+                  <p className="mt-1 text-[10px] font-bold text-[#1f4e79]">Marketplace →</p>
                 </div>
               </div>
 
@@ -360,7 +360,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                 <span className="text-[10px] text-[#3478bb] group-hover:underline">Open →</span>
               </div>
               <p className="font-display mt-3 text-xl font-semibold text-[#212121] dark:text-white">
-                My Wallet
+                Credit Wallet
               </p>
               <p className="text-[11px] text-[#595959] dark:text-stone-400">
                 Teach to earn, learn to spend.
@@ -449,13 +449,13 @@ export const HomePage: React.FC<HomePageProps> = ({
         </div>
       </section>
 
-      {/* 4. THE SKILLS CATALOGUE (Asymmetric Bento Grid) */}
+      {/* 4. SKILL MARKETPLACE (Asymmetric Bento Grid) */}
       <section className="border-t border-[#e7e4db] py-16 dark:border-stone-800">
         <p className="text-[11px] font-bold tracking-widest text-[#595959] uppercase dark:text-stone-400">
-          THE SKILLS CATALOGUE
+          SKILL MARKETPLACE
         </p>
         <h2 className="font-display mt-2 text-3xl font-semibold tracking-tight text-[#212121] sm:text-4xl dark:text-white">
-          {offers.length} peer skills across five areas
+          {offers.length} skill offers across five categories
         </h2>
         <p className="mt-2 max-w-2xl text-sm text-[#595959] dark:text-stone-400">
           Click any area below to jump directly into the filtered Marketplace — or add your own offer in the Mentor Desk.
@@ -697,7 +697,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           <div className="mt-8 grid gap-4 sm:grid-cols-2">
             <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
               <Building2 className="h-6 w-6 text-[#6dcaee]" />
-              <h3 className="font-display mt-3 text-xl font-semibold">Explore Marketplace</h3>
+              <h3 className="font-display mt-3 text-xl font-semibold">Skill Marketplace</h3>
               <p className="mt-2 text-xs leading-relaxed text-stone-300">
                 Search 14+ student offers, filter by category and level, compare ratings, and book an open 30 or 60 minute slot in seconds.
               </p>

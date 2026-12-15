@@ -110,7 +110,7 @@ export const HowItWorksPage: React.FC<HowItWorksPageProps> = ({ onNavigate }) =>
           onClick={() => onNavigate('marketplace')}
           className="inline-flex items-center gap-2 rounded-full bg-[#f5c738] px-7 py-3 text-sm font-bold text-[#212121] card-shadow hover:brightness-95"
         >
-          <span>Try Exploring Skills</span>
+          <span>Open Skill Marketplace</span>
           <ArrowRight className="h-4 w-4" />
         </button>
         <button

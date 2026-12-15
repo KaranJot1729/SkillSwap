@@ -86,7 +86,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
         <div className="flex items-start justify-between border-b border-[#e7e4db] bg-white p-6 dark:border-stone-800 dark:bg-stone-950">
           <div>
             <p className="text-[11px] font-bold tracking-widest text-[#3478bb] uppercase dark:text-[#6dcaee]">
-              {offer.category} · {offer.level}
+              SESSION BOOKING · {offer.category} · {offer.level}
             </p>
             <h2
               id="booking-modal-title"
@@ -148,7 +148,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
                 onClick={onClose}
                 className="flex-1 rounded-full border border-[#e7e4db] bg-white py-2.5 text-sm font-bold text-[#212121] hover:bg-[#f2f0e9] dark:border-stone-700 dark:bg-stone-800 dark:text-stone-200"
               >
-                Back to Skills
+                Back to Marketplace
               </button>
               <button
                 type="button"

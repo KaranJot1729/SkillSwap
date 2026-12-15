@@ -348,7 +348,7 @@ export function App() {
               How It Works
             </button>
             <button type="button" onClick={() => navigateTo('marketplace')} className="text-left hover:text-[#212121] dark:hover:text-white">
-              Explore Skills
+              Marketplace
             </button>
             <button type="button" onClick={() => navigateTo('sessions')} className="text-left hover:text-[#212121] dark:hover:text-white">
               My Sessions

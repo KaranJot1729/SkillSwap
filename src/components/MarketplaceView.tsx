@@ -179,10 +179,10 @@ export const MarketplaceView: React.FC<MarketplaceViewProps> = ({
       <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
         <div>
           <p className="text-[11px] font-bold tracking-widest text-[#3478bb] uppercase dark:text-[#6dcaee]">
-            THE SKILLS CATALOGUE
+            SKILL MARKETPLACE
           </p>
           <h1 className="font-display mt-1 text-3xl font-semibold tracking-tight text-[#212121] sm:text-4xl dark:text-white">
-            Explore Skills
+            Skill Marketplace
           </h1>
           <p className="mt-1 text-sm text-[#595959] dark:text-stone-400">
             Browse {offers.length} peer-led offers, filter by category and level, and book open slots.
@@ -515,7 +515,7 @@ export const MarketplaceView: React.FC<MarketplaceViewProps> = ({
                       onClick={() => onSelectOfferForBooking(offer)}
                       className="w-full rounded-full bg-[#f5c738] py-2.5 text-xs font-bold text-[#212121] transition duration-200 hover:brightness-95 active:scale-[0.98]"
                     >
-                      Choose Time Slot &amp; Book →
+                      Session Booking →
                     </button>
                   )}
                 </div>
